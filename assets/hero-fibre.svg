@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Stylised structured optical fibre">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#002c5c"/>
+      <stop offset="0.55" stop-color="#07529b"/>
+      <stop offset="1" stop-color="#32aae9"/>
+    </linearGradient>
+    <radialGradient id="core" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.25" stop-color="#32aae9"/>
+      <stop offset="0.7" stop-color="#07529b"/>
+      <stop offset="1" stop-color="#002c5c"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)" rx="34"/>
+  <path d="M420 245 C590 205 735 150 900 70" fill="none" stroke="#32aae9" stroke-width="18" opacity=".55"/>
+  <path d="M420 270 C620 240 770 225 900 210" fill="none" stroke="#ffffff" stroke-width="7" opacity=".75"/>
+  <path d="M420 295 C610 310 760 340 900 420" fill="none" stroke="#ed7132" stroke-width="10" opacity=".75"/>
+  <g transform="translate(300 260)" filter="url(#glow)">
+    <ellipse rx="205" ry="160" fill="#001f42" opacity=".42"/>
+    <circle r="128" fill="url(#core)" stroke="#ffffff" stroke-opacity=".9" stroke-width="6"/>
+    <circle r="101" fill="#f7fbff" stroke="#32aae9" stroke-width="6"/>
+    <circle r="30" fill="#002c5c"/>
+    <g fill="#32aae9" stroke="#002c5c" stroke-width="3">
+      <circle cx="0" cy="-68" r="18"/><circle cx="40" cy="-56" r="18"/><circle cx="65" cy="-22" r="18"/>
+      <circle cx="65" cy="22" r="18"/><circle cx="40" cy="56" r="18"/><circle cx="0" cy="68" r="18"/>
+      <circle cx="-40" cy="56" r="18"/><circle cx="-65" cy="22" r="18"/><circle cx="-65" cy="-22" r="18"/><circle cx="-40" cy="-56" r="18"/>
+    </g>
+    <g fill="#ed7132">
+      <circle cx="0" cy="-38" r="10"/><circle cx="30" cy="-24" r="10"/><circle cx="30" cy="24" r="10"/>
+      <circle cx="0" cy="38" r="10"/><circle cx="-30" cy="24" r="10"/><circle cx="-30" cy="-24" r="10"/>
+    </g>
+  </g>
+  <circle cx="796" cy="122" r="7" fill="#fff"/><circle cx="835" cy="97" r="4" fill="#fff" opacity=".8"/>
+</svg>
